@@ -5,6 +5,24 @@ Frames, charts, scroll bars and widgets are drawn with the IBM PC "extended ASCI
 line-drawing and block graphics (`╔═╗ ┌─┐ █ ▄ ▒ ░ ·`) when the terminal can show them, and with
 plain 7-bit ASCII (`+-+ | # .`) otherwise.
 
+## Screenshots
+
+**Overview**: heap, threads, classes and CPU charts (braille-dot graphics)
+
+![Overview tab](docs/screenshots/overview.png)
+
+**Memory**: heap chart, details, and per-pool usage bars
+
+![Memory tab](docs/screenshots/memory.png)
+
+**Threads**: thread count chart, thread list and stack trace of the selected thread
+
+![Threads tab](docs/screenshots/threads.png)
+
+**MBeans**: MBean tree with attributes, operations, notifications and metadata
+
+![MBeans tab](docs/screenshots/mbeans.png)
+
 ## Build & run
 
 ```
